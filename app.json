@@ -1,7 +1,8 @@
 {
   "expo": {
     "name": "Finovo",
-    "slug": "finovo",
+    "slug": "frontend",
+    "owner": "mahesh-b",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/app-icon.png",
@@ -20,13 +21,27 @@
         "foregroundImage": "./assets/app-adaptive.png",
         "backgroundColor": "#171717"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.maheshb.finovofrontend"
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
-      "@react-native-community/datetimepicker"
-    ]
+      "@react-native-community/datetimepicker",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "9de5074b-b3a4-4979-a8c3-1fe448634721"
+      }
+    }
   }
 }
